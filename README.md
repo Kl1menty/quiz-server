@@ -58,7 +58,7 @@ pytest -v
 
 Образ будет опубликован в GitHub Container Registry:
 
-`ghcr.io/USERNAME/quiz-server:latest`
+`ghcr.io//Kl1menty/quiz-server:latest`
 
 Для запуска опубликованного образа будет предоставлена инструкция с использованием Docker Compose.
 
