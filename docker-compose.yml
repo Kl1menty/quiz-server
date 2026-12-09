@@ -15,8 +15,8 @@ services:
       retries: 10
 
   server:
-    build: .
-    image: quiz-server:latest
+    image: ghcr.io/kl1menty/quiz-server:latest
+    pull_policy: always
     restart: unless-stopped
     ports:
       - "8000:8000"
