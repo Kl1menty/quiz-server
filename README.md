@@ -58,10 +58,10 @@ pytest -v
 
 Образ будет опубликован в GitHub Container Registry:
 
-`ghcr.io//Kl1menty/quiz-server:latest`
+`ghcr.io/Kl1menty/quiz-server:latest`
 
 Для запуска опубликованного образа будет предоставлена инструкция с использованием Docker Compose.
 
 ## Документация
 
-[OpenAPI / Swagger UI](./docs/index.html)
+[OpenAPI / Swagger UI](https://Kl1menty.github.io/quiz-server/)
