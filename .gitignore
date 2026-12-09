@@ -1,0 +1,22 @@
+
+# Python environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Test cache
+.pytest_cache/
+test_quiz.db
+
+# Environment variables
+.env
+
+# IDE
+.idea/
+
+# System
+.DS_Store
+Thumbs.db
