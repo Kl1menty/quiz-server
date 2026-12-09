@@ -4,8 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Quiz Constructor API — Documentation</title>
+    <title>Quiz Constructor API</title>
 
     <link
         rel="stylesheet"
@@ -19,7 +18,7 @@
         }
 
         .header {
-            padding: 18px 30px;
+            padding: 20px 30px;
             background: #202b3c;
             color: white;
             font-family: Arial, sans-serif;
@@ -27,21 +26,19 @@
 
         .header h1 {
             margin: 0;
-            font-size: 22px;
+            font-size: 24px;
         }
 
         .header p {
-            margin: 7px 0 0;
             color: #cbd5e1;
         }
     </style>
 </head>
-
 <body>
 
     <div class="header">
         <h1>Quiz Constructor API</h1>
-        <p>Документация REST API конструктора викторин</p>
+        <p>REST API для конструктора и прохождения викторин</p>
     </div>
 
     <div id="swagger-ui"></div>
@@ -54,9 +51,7 @@
                 url: "./openapi.json",
                 dom_id: "#swagger-ui",
                 deepLinking: true,
-                presets: [
-                    SwaggerUIBundle.presets.apis
-                ],
+                presets: [SwaggerUIBundle.presets.apis],
                 layout: "BaseLayout"
             });
         };
