@@ -9,7 +9,7 @@ load_dotenv()
 
 DATABASE_URL = os.getenv(
     "DATABASE_URL",
-    "postgresql+psycopg://quiz_user:quiz_password@localhost:5432/quiz_db"
+    "sqlite:///./quiz.db"
 )
 
 connect_args = {}
